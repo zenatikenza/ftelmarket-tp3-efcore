@@ -1,0 +1,11 @@
+@FTELMarket.Api_HostAddress = http://localhost:5274
+
+GET {{FTELMarket.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+### 1. Re-peupler les 860 000 lignes complètes
+POST http://localhost:5274/api/lab/reseed
+
+### 2. Chronométrer les 4 stratégies d'insertion (Q4)
+GET http://localhost:5274/api/lab/insertions
+
+###
